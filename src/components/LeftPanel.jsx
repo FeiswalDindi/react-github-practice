@@ -4,7 +4,7 @@ export default function LeftPanel() {
       {/* Top navigation area */}
       <div className="top-nav">
         <button className="back-arrow">←</button>
-        <span className="sign-in-link">Already member? <a href="#">Sign in</a></span>
+        <span className="sign-in-link">Already member? <a href="#">Sign in LEWYsssssssd</a></span>
       </div>
 
       {/* Main form area */}
