@@ -5,7 +5,7 @@
 
 body {
   margin: 0;
-  background-color: #cddbfe; /* The light blue background behind the app */
+  background-color: hot-pink; /* The light blue background behind the app */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,7 +18,7 @@ body {
   display: flex; /* This is the magic word that puts left and right side-by-side */
   width: 1000px;
   min-height: 600px;
-  background-color: white;
+  background-color: red;
   border-radius: 24px;
   box-shadow: 0 20px 40px rgba(0,0,0,0.1);
   overflow: hidden; /* Keeps the blue right side from spilling out of the rounded corners */
